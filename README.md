@@ -6,7 +6,7 @@ Source was split from the old monorepo (`hp-x3-bringup` branch) into separate `l
 
 * Manifest: https://github.com/abobij/android_local_manifests
 * Device: [raptor](https://github.com/abobij/android_device_hp_raptor), [falkon](https://github.com/abobij/android_device_hp_falkon), [msm8996-common](https://github.com/abobij/android_device_hp_msm8996-common)
-* Vendor & kernel: [proprietary_vendor_hp](https://github.com/abobij/proprietary_vendor_hp), [android_kernel_hp_msm8996](https://github.com/abobij/android_kernel_hp_msm8996)
+* Vendor & kernel: [proprietary_vendor_hp](https://github.com/abobij/proprietary_vendor_hp), [android_kernel_hp_msm8996](https://github.com/abobij/android_kernel_hp_msm8996) (`lineage-17.1`; use `lineage-17.1-bakasu` with `--recurse-submodules` to build with BakaSU)
 * Platform forks: [frameworks/av](https://github.com/abobij/android_frameworks_av), [frameworks/base](https://github.com/abobij/android_frameworks_base), [frameworks/native](https://github.com/abobij/android_frameworks_native), [hardware/interfaces](https://github.com/abobij/android_hardware_interfaces), [display](https://github.com/abobij/android_hardware_qcom_display), [Settings](https://github.com/abobij/android_packages_apps_Settings)
 
 ## Supported devices
@@ -54,3 +54,5 @@ Source was split from the old monorepo (`hp-x3-bringup` branch) into separate `l
 Thanks to [Computershik73](https://github.com/Computershik73) for testing `falkon`, and **ReAct17e** for testing and fixing `falkon` voice-call audio (`Earpiece` policy, `QcRilAm` bridge, and `ACDB` calibration).
 
 `falkon` stereo routing is based on the EliteStereo module by Computershik and DeadlyKPSS.
+
+`falkon` voice-call audio and `ACDB` calibration (`Global` / `Handset`) are based on testing and manual calibration fixes by ReAct17e.
