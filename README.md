@@ -20,8 +20,8 @@ Source was split from the old monorepo (`hp-x3-bringup` branch) into separate `l
 | :---------------: | :----: | :----: | :-----------------------------------------------------------------------------: |
 |       Boot        |   ✅    |   ✅    |                          Boots with display and touch.                          |
 |      Wifi/BT      |   ✅    |   ✅    |                                                                                 |
-|       Audio       |   ✅    |   ✅    |   Main speaker, bottom mic, 3.5mm jack, A2DP; `falkon` stereo pending retest    |
-|        RIL        |   ✅    |   ❓    |              Dual-SIM works on `raptor`<br>Calls/Data/SMS untested              |
+|       Audio       |   ✅    |   ✅    | Main speaker, bottom mic, 3.5mm jack, A2DP; `falkon` media & call audio verified, stereo L/R balance pending retest |
+|        RIL        |   ✅    |   ✅    | `raptor`: Dual-SIM registration & SMS verified (calls/data untested)<br>`falkon`: voice calls verified (data/SMS untested) |
 |     Keystore      |   ✅    |   ✅    |                                                                                 |
 |    Encryption     |   ✅    |   ❓    |                                       FBE                                       |
 |      USB ADB      |   ✅    |   ✅    |                                                                                 |
@@ -51,6 +51,6 @@ Source was split from the old monorepo (`hp-x3-bringup` branch) into separate `l
 * ~~Investigate GPU hangs when they recur and observe SLPI recovery on a natural watchdog.~~
 * ~~Fix SELinux and FDE.~~
 
-Thanks to [Computershik73](https://github.com/Computershik73) for testing `falkon`
+Thanks to [Computershik73](https://github.com/Computershik73) for testing `falkon`, and **ReAct17e** for testing and fixing `falkon` voice-call audio (`Earpiece` policy, `QcRilAm` bridge, and `ACDB` calibration).
 
 `falkon` stereo routing is based on the EliteStereo module by Computershik and DeadlyKPSS.
